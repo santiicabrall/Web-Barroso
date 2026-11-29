@@ -44,7 +44,7 @@ window.VYB_CONFIG = {
     "phone": "+5493416615857",
     "whatsapp": "+5493416615857",
     "email": "agusbarroso2020@gmail.com",
-    "instagram": "https://www.instagram.com/aguu_barroso/",
+    "instagram": "https://link.me/aguu_barroso",
     "tiktok": ""
   },
   "facts": [
@@ -127,49 +127,52 @@ window.VYB_CONFIG = {
   },
   "partnerships": [
     {
-      "id": "campamento",
-      "tag": {
-        "es": "01 / ALIANZA POR CANJE",
-        "en": "01 / PRODUCT PARTNERSHIP"
-      },
-      "title": {
-        "es": "PROVEEDOR DEL CAMPAMENTO",
-        "en": "TRAINING CAMP PARTNER"
-      },
-      "body": {
-        "es": "Integrá tus productos o servicios a la preparación diaria. Contenido en contexto real, historias y presencia en publicaciones del equipo.",
-        "en": "Bring your products or services into daily preparation. Real-context content, stories and visibility in team posts."
-      }
+        "id": "campamento",
+        "url": "assets/modalidad%201.pdf",
+        "tag": {
+            "es": "01 / ALIANZA POR CANJE",
+            "en": "01 / PRODUCT PARTNERSHIP"
+        },
+        "title": {
+            "es": "PROVEEDOR DEL CAMPAMENTO",
+            "en": "TRAINING CAMP PARTNER"
+        },
+        "body": {
+            "es": "Integrá tus productos o servicios a la preparación diaria.",
+            "en": "Bring your products or services into daily preparation."
+        }
     },
     {
-      "id": "indumentaria",
-      "tag": {
-        "es": "02 / PRESENCIA DE MARCA",
-        "en": "02 / BRAND VISIBILITY"
-      },
-      "title": {
-        "es": "SPONSOR OFICIAL",
-        "en": "OFFICIAL SPONSOR"
-      },
-      "body": {
-        "es": "Presencia de tu marca en indumentaria y bandera, con ubicaciones y acciones de difusión acordadas para el proyecto deportivo.",
-        "en": "Brand placement on apparel and the flag, with placements and promotional deliverables agreed for the sporting project."
-      }
+        "id": "indumentaria",
+        "url": "assets/modalidad%202.pdf",
+        "tag": {
+            "es": "02 / PRESENCIA DE MARCA",
+            "en": "02 / BRAND VISIBILITY"
+        },
+        "title": {
+            "es": "SPONSOR OFICIAL",
+            "en": "OFFICIAL SPONSOR"
+        },
+        "body": {
+            "es": "Presencia de tu marca en indumentaria y bandera.",
+            "en": "Brand placement on apparel and the flag."
+        }
     },
     {
-      "id": "integral",
-      "tag": {
-        "es": "03 / CONTENIDO + PRESENCIA",
-        "en": "03 / CONTENT + VISIBILITY"
-      },
-      "title": {
-        "es": "PARTNER INTEGRAL",
-        "en": "INTEGRATED PARTNER"
-      },
-      "body": {
-        "es": "Una propuesta que combina presencia física de marca con video e historias individuales para contar tu negocio dentro del recorrido del atleta.",
-        "en": "A partnership combining physical brand visibility with a dedicated video and stories that connect your business with the athlete’s journey."
-      }
+        "id": "integral",
+        "url": "assets/modalidad%203.pdf",
+        "tag": {
+            "es": "03 / CONTENIDO + PRESENCIA",
+            "en": "03 / CONTENT + VISIBILITY"
+        },
+        "title": {
+            "es": "PARTNER INTEGRAL",
+            "en": "INTEGRATED PARTNER"
+        },
+        "body": {
+            "es": "Una propuesta que combina presencia física de marca con video e historias.",
+            "en": "A partnership combining physical brand visibility with video and stories."
+        }
     }
   ],
   "gallery": [
@@ -249,17 +252,17 @@ window.VYB_CONFIG = {
   "translations": {
     "en": {
       "skip": "Skip to content",
-      "navAbout": "The athlete",
-      "navCareer": "Career",
-      "navGallery": "In action",
-      "navPartners": "Partnerships",
-      "navContact": "Contact",
+      "navAbout": "THE ATHLETE",
+      "navCareer": "CAREER",
+      "navGallery": "IN ACTION",
+      "navPartners": "PARTNERSHIPS",
+      "navContact": "CONTACT",
       "navLabel": "Main navigation",
       "footerNav": "Footer navigation",
       "openMenu": "Open menu",
       "closeMenu": "Close menu",
       "languageSwitch": "Switch to Spanish",
-      "contactCTA": "Let’s talk",
+      "contactCTA": "LET’S TALK",
       "heroEye": "ROSARIO, ARGENTINA / PROFESSIONAL MMA",
       "heroFirst": "AGUSTÍN",
       "heroLast": "BARROSO.",
@@ -347,17 +350,18 @@ window.VYB_CONFIG = {
     },
     "es": {
       "skip": "Saltar al contenido",
-      "navAbout": "El atleta",
-      "navCareer": "Trayectoria",
-      "navGallery": "En acción",
-      "navPartners": "Sponsors",
-      "navContact": "Contacto",
+      "navAbout": "EL ATLETA",
+      "navCareer": "TRAYECTORIA",
+      "navCoaching": "ASESORÍAS",
+      "navGallery": "EN ACCIÓN",
+      "navPartners": "SPONSORS",
+      "navContact": "CONTACTO",
       "navLabel": "Navegación principal",
       "footerNav": "Navegación del pie",
       "openMenu": "Abrir menú",
       "closeMenu": "Cerrar menú",
       "languageSwitch": "Cambiar a inglés",
-      "contactCTA": "Hablemos",
+      "contactCTA": "HABLEMOS",
       "heroEye": "ROSARIO, ARGENTINA / MMA PROFESIONAL",
       "heroFirst": "AGUSTÍN",
       "heroLast": "BARROSO.",
@@ -430,7 +434,7 @@ window.VYB_CONFIG = {
       "backTop": "Volver al inicio",
       "noScript": "Activá JavaScript para usar el selector de idioma y la galería interactiva. Los enlaces de contacto siguen disponibles.",
       "teamLabel": "MMA / BETTA TEAM",
-      "navCoaching": "Asesorías",
+      "navCoaching": "ASESORÍAS",
       "coachingEye": "FORMACIÓN / ASESORÍAS",
       "coachingTitle": "LA EXPERIENCIA.",
       "coachingAccent": "TAMBIÉN SE COMPARTE.",
