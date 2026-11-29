@@ -1,3 +1,4 @@
+
 # Agustín Barroso — sitio oficial
 
 Sitio web estático de presentación de Agustín Barroso, deportista de MMA de Rosario, Argentina. Incluye español (predeterminado) e inglés, trayectoria, asesorías, galería de seis videos y datos de contacto.
@@ -39,3 +40,4 @@ Cuando el dominio definitivo esté activo, actualizar el valor `seo.canonical` d
 ## Comprobación de entrega
 
 El ZIP incluye los seis videos de la galería en `assets/videos/` y sus seis imágenes de portada. Mantener siempre las rutas relativas y los nombres de los archivos. Revisar la página publicada y la reproducción de videos en celular y escritorio después del despliegue.
+
