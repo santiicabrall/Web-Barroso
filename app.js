@@ -429,20 +429,18 @@
     }
 
     function contacts() {
-        $('email-link').hidden = !c.contact.email;
-
         const emailMessage = '¡Hola! Quiero más información sobre las asesorías personalizadas online.';
+
         const emailSubject = 'Consulta sobre asesorías personalizadas';
 
         $('email-link').href = c.contact.email
-        ? 'https://mail.google.com/mail/?view=cm&fs=1' +
-        '&to=' + encodeURIComponent(c.contact.email) +
-        '&su=' + encodeURIComponent(emailSubject) +
-        '&body=' + encodeURIComponent(emailMessage)
-        : '#contact';
+            ? 'mailto:' + c.contact.email +
+            '?subject=' + encodeURIComponent(emailSubject) +
+            '&body=' + encodeURIComponent(emailMessage)
+            : '#contact';
 
-        $('email-link').target = '_blank';
-        $('email-link').rel = 'noopener noreferrer';
+        $('email-link').removeAttribute('target');
+        $('email-link').removeAttribute('rel');
 
         $('contact-email').textContent = c.contact.email || '';
 
