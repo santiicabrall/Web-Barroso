@@ -431,8 +431,13 @@
     function contacts() {
         $('email-link').hidden = !c.contact.email;
 
+        const emailMessage = '¡Hola! Quiero más información sobre las asesorías personalizadas online.';
+        const emailSubject = 'Consulta sobre asesorías personalizadas';
+
         $('email-link').href = c.contact.email
-            ? 'mailto:' + c.contact.email
+            ? 'mailto:' + c.contact.email +
+            '?subject=' + encodeURIComponent(emailSubject) +
+            '&body=' + encodeURIComponent(emailMessage)
             : '#contact';
 
         $('contact-email').textContent = c.contact.email || '';
