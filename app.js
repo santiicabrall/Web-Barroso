@@ -435,10 +435,14 @@
         const emailSubject = 'Consulta sobre asesorías personalizadas';
 
         $('email-link').href = c.contact.email
-            ? 'mailto:' + c.contact.email +
-            '?subject=' + encodeURIComponent(emailSubject) +
-            '&body=' + encodeURIComponent(emailMessage)
-            : '#contact';
+        ? 'https://mail.google.com/mail/?view=cm&fs=1' +
+        '&to=' + encodeURIComponent(c.contact.email) +
+        '&su=' + encodeURIComponent(emailSubject) +
+        '&body=' + encodeURIComponent(emailMessage)
+        : '#contact';
+
+        $('email-link').target = '_blank';
+        $('email-link').rel = 'noopener noreferrer';
 
         $('contact-email').textContent = c.contact.email || '';
 
